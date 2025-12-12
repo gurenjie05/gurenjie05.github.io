@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频拍摄功能使用指南</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #3498db;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+        .step {
+            margin-bottom: 20px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        .step-number {
+            background-color: #3498db;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        .screenshot {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            border: 1px solid #ddd;
+        }
+        .note {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 30px;
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>视频拍摄功能使用指南</h1>
+    <p>本指南将帮助您使用个人主页上的视频拍摄项目功能，轻松添加和管理您的视频作品。</p>
+        
+        <h2>功能特点</h2>
+        <ul>
+            <li>最多可添加3个视频作品</li>
+            <li>支持添加视频标题和描述</li>
+            <li>实时预览视频内容</li>
+            <li>自动保存到本地浏览器</li>
+            <li>响应式设计，适配各种设备</li>
+        </ul>
+        
+        <h2>添加视频步骤</h2>
+        
+        <div class="step">
+            <h3><span class="step-number">1</span>打开个人主页</h3>
+            <p>在浏览器中打开 <strong>index.html</strong> 文件，向下滚动到 <strong>视频拍摄项目</strong> 区域。</p>
+        </div>
+        
+        <div class="step">
+            <h3><span class="step-number">2</span>选择视频位置</h3>
+            <p>在视频拍摄区域，您会看到3个视频占位符。将鼠标悬停在任意一个视频占位符上，会显示 <strong>打开视频</strong> 按钮。</p>
+        </div>
+        
+        <div class="step">
+            <h3><span class="step-number">3</span>上传视频文件</h3>
+            <p>点击 <strong>编辑视频</strong> 按钮，浏览器会打开文件选择对话框。选择您想要上传的视频文件（支持 MP4 等常见视频格式）。</p>
+            <div class="note">
+                <strong>注意：</strong> 为了获得最佳效果，建议上传分辨率适中（如 720p）的视频文件，文件大小不宜过大。
+            </div>
+        </div>
+        
+        <div class="step">
+            <h3><span class="step-number">4</span>添加视频信息</h3>
+            <p>视频上传后，在视频下方的输入框中：</p>
+            <ul>
+                <li>在 <strong>视频标题</strong> 输入框中输入视频的标题</li>
+                <li>在 <strong>视频描述</strong> 文本框中输入视频的详细描述</li>
+            </ul>
+        </div>
+        
+        <div class="step">
+            <h3><span class="step-number">5</span>保存视频项目</h3>
+            <p>完成所有视频的添加和信息填写后，点击 <strong>保存所有视频</strong> 按钮。系统会将您的视频项目保存到浏览器的本地存储中。</p>
+            <div class="note">
+                <strong>提示：</strong> 保存后，即使关闭浏览器或刷新页面，您的视频项目也会被保留。
+            </div>
+        </div>
+        
+        <h2>管理视频</h2>
+        
+        <div class="step">
+            <h3>编辑已添加的视频</h3>
+            <p>将鼠标悬停在已添加的视频上，点击 <strong>编辑视频</strong> 按钮可以更换视频文件。</p>
+        </div>
+        
+        <div class="step">
+            <h3>移除视频</h3>
+            <p>将鼠标悬停在已添加的视频上，点击 <strong>移除视频</strong> 按钮可以删除该视频。</p>
+        </div>
+        
+        <div class="step">
+            <h3>清空所有视频</h3>
+            <p>点击 <strong>清空所有视频</strong> 按钮可以删除所有已添加的视频项目。</p>
+            <div class="note">
+                <strong>注意：</strong> 此操作会永久删除所有视频项目，请谨慎使用。
+            </div>
+        </div>
+        
+        <h2>技术说明</h2>
+        <ul>
+            <li>视频文件会以数据 URL 的形式存储在浏览器的本地存储中</li>
+            <li>建议每个视频文件大小不超过 50MB，以免占用过多浏览器存储</li>
+            <li>支持的视频格式包括：MP4、WebM、OGG 等 HTML5 支持的视频格式</li>
+            <li>如果需要在其他设备上查看您的视频项目，您需要重新上传视频文件</li>
+        </ul>
+        
+        <a href="index.html" class="back-link">返回个人主页</a>
+    </div>
+</body>
+</html>

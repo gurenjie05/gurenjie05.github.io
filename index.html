@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 - 谷仁杰</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>谷仁杰</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#contact">联系方式</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>你好，我是 <span>谷仁杰</span></h2>
+                <p>一名充满激情的计算机专业的学生</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">查看我的项目</a>
+                    <a href="#contact" class="btn btn-secondary">联系我</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>我是一名拥有3年在校学习经验，专注于创建美观、用户友好的Web应用。我热爱编程，喜欢不断学习新技术，以提升自己的技能。</p>
+                    <p>我擅长使用HTML、CSS和JavaScript构建响应式网站，并且熟悉现代前端框架如React和Vue.js。我也有后端开发经验，能够使用Node.js构建完整的Web应用。</p>
+                    <p>在工作之余，我喜欢阅读技术博客、参加技术会议，以及开发个人项目来实践新学到的技能。</p>
+                </div>
+                <div class="about-image">
+                    <div class="profile-pic">
+                        <picture>
+                            <img id="profileImage" src="picture.jpg" alt="头像">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">技能</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-linux"></i>
+                    <h3>Linux</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-database"></i>
+                    <h3>MySQL</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">我的项目</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="fall Guys.png" alt="糖豆人游戏">
+                    </div>
+                    <div class="project-info">
+                        <h3>糖豆人游戏</h3>
+                        <p>使用HTML5 Canvas和JavaScript开发的平台跳跃游戏，包含多个关卡、金币收集和障碍物躲避功能。</p>
+                        <div class="project-links">
+                            <a href="fallguys.html" class="btn btn-small"><i class="fas fa-play"></i> 开始游戏</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="snake.png" alt="贪吃蛇游戏">
+                    </div>
+                    <div class="project-info">
+                        <h3>贪吃蛇游戏</h3>
+                        <p>使用HTML5 Canvas和JavaScript开发的经典贪吃蛇游戏，包含分数记录、等级系统和游戏控制功能。</p>
+                        <div class="project-links">
+                            <a href="snake.html" class="btn btn-small"><i class="fas fa-play"></i> 开始游戏</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 图片拍摄项目 -->
+    <section id="photo-projects" class="photo-projects">
+        <div class="container">
+            <h2 class="section-title">图片拍摄项目</h2>
+            <div class="image-editor">
+                <div class="image-editor-header">
+                    <h3>我的拍摄作品集</h3>
+                    <p>最多可添加3个拍摄作品</p>
+                </div>
+                <div class="image-grid">
+                    <!-- 视频1 -->
+                    <div class="image-item">
+                        <div class="image-preview">
+                            <video id="image1" controls alt="视频预览">
+                                <source src="video1.mp4" type="video/mp4">
+                                您的浏览器不支持HTML5视频。
+                            </video>
+                        </div>
+                    </div>
+                    
+                    <!-- 视频2 -->
+                    <div class="image-item">
+                        <div class="image-preview">
+                            <video id="image2" controls alt="视频预览">
+                                <source src="video2.mp4" type="video/mp4">
+                                您的浏览器不支持HTML5视频。
+                            </video>
+                        </div>
+                    </div>
+                    
+                    <!-- 视频3 -->
+                    <div class="image-item">
+                        <div class="image-preview">
+                            <video id="image3" controls alt="视频预览">
+                                <source src="video3.mp4" type="video/mp4">
+                                您的浏览器不支持HTML5视频。
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">联系方式</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>3606036307@qq.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+86 176 xxxx 5742</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>新疆伊犁霍城县</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="您的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="您的邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="您的留言" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">发送留言</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 谷仁杰. 保留所有权利.</p>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

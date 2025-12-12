@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>糖豆人游戏</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 糖豆人游戏样式 */
+        .fallguys-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .game-title {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .game-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+            color: #2c3e50;
+        }
+        
+        #gameCanvas {
+            border: 3px solid #2c3e50;
+            border-radius: 10px;
+            background-color: #87ceeb;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .game-controls {
+            margin-top: 20px;
+        }
+        
+        .btn-game {
+            padding: 10px 20px;
+            margin: 0 10px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-start {
+            background-color: #27ae60;
+            color: white;
+        }
+        
+        .btn-start:hover {
+            background-color: #229954;
+            transform: translateY(-2px);
+        }
+        
+        .btn-pause {
+            background-color: #f39c12;
+            color: white;
+        }
+        
+        .btn-pause:hover {
+            background-color: #e67e22;
+            transform: translateY(-2px);
+        }
+        
+        .btn-reset {
+            background-color: #e74c3c;
+            color: white;
+        }
+        
+        .btn-reset:hover {
+            background-color: #c0392b;
+            transform: translateY(-2px);
+        }
+        
+        .game-instructions {
+            margin-top: 30px;
+            text-align: left;
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .game-instructions h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .game-instructions ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .game-instructions li {
+            margin-bottom: 8px;
+            color: #666;
+        }
+        
+        .game-instructions li i {
+            margin-right: 10px;
+            color: #3498db;
+        }
+        
+        @media (max-width: 768px) {
+            .game-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            #gameCanvas {
+                width: 100%;
+                height: auto;
+            }
+            
+            .btn-game {
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="fallguys-container">
+        <h1 class="game-title">糖豆人游戏</h1>
+        
+        <div class="game-info">
+            <div><strong>玩家:</strong> <span id="players">1/10</span></div>
+            <div><strong>分数:</strong> <span id="score">0</span></div>
+            <div><strong>关卡:</strong> <span id="level">1</span></div>
+            <div><strong>状态:</strong> <span id="status">准备开始</span></div>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div class="game-controls">
+            <button class="btn-game btn-start" id="startBtn">开始游戏</button>
+            <button class="btn-game btn-pause" id="pauseBtn" disabled>暂停游戏</button>
+            <button class="btn-game btn-reset" id="resetBtn">重新开始</button>
+        </div>
+        
+        <div class="game-instructions">
+            <h3>游戏说明:</h3>
+            <ul>
+                <li><i class="fas fa-arrow-up"></i> 使用方向键 ↑ 跳跃</li>
+                <li><i class="fas fa-arrow-left"></i> 使用方向键 ← 向左移动</li>
+                <li><i class="fas fa-arrow-right"></i> 使用方向键 → 向右移动</li>
+                <li><i class="fas fa-space"></i> 空格键 跳跃</li>
+                <li><i class="fas fa-play"></i> 点击"开始游戏"按钮开始游戏</li>
+                <li><i class="fas fa-pause"></i> 点击"暂停游戏"按钮暂停游戏</li>
+                <li><i class="fas fa-redo"></i> 点击"重新开始"按钮重新开始游戏</li>
+                <li><i class="fas fa-info-circle"></i> 避开障碍物，收集金币，到达终点</li>
+                <li><i class="fas fa-exclamation-triangle"></i> 不要掉落平台或被障碍物击中</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="fallguys.js"></script>
+</body>
+</html>
